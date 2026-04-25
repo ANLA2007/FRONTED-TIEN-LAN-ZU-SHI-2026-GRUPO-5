@@ -1,0 +1,561 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.login {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0d3b2e, #1f7a63, #6fcf97);
+}
+
+.caja {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 800px;
+    border-radius: 25px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(31,122,99,0.35), rgba(13,59,46,0.35));
+}
+
+.logo img {
+    width: 260px;
+}
+
+.formulario {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #e8f5e9;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo label {
+    color: #e8f5e9;
+    font-size: 14px;
+}
+
+.campo input {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.opciones {
+    display: flex;
+    justify-content: space-between;
+    color: #e8f5e9;
+    font-size: 14px;
+}
+
+/* ✔ SOLO CAMBIO AQUÍ */
+.formulario button {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #2ecc71, #145a32);
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.formulario a button {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .caja {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .logo img {
+        width: 150px;
+        margin: 20px 0;
+    }
+}
+
+.pagina-home {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: 
+        radial-gradient(circle at 50% 20%, rgba(255, 193, 7, 0.5), transparent 50%),
+        radial-gradient(circle at 10% 85%, rgba(76, 175, 80, 0.6), transparent 50%),
+        #fcfcfc;
+    display: flex;
+    flex-direction: column;
+}
+
+.pagina-home .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 80px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+.pagina-home .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: none;
+    text-decoration: none;
+    border: none;
+}
+
+.pagina-home .logo img {
+    width: 60px;
+    height: auto;
+    background: transparent;
+}
+
+.pagina-home .logo span {
+    font-size: 26px;
+    font-style: italic;
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.pagina-home .menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.pagina-home .menu span {
+    color: #436d4e;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+.pagina-home .menu button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pagina-home .contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex-grow: 1;
+    align-items: center;
+    padding: 40px 10%;
+}
+
+.pagina-home .imagen img {
+    max-width: 90%;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.15));
+}
+
+.pagina-home .descripcion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.pagina-home .titulo-grande {
+    font-size: 65px;
+    color: #2e7d32;
+    margin: 0;
+    font-weight: 800;
+}
+
+.pagina-home .titulo-chico {
+    font-size: 28px;
+    color: #666;
+    margin: 5px 0 0 0;
+}
+
+.pagina-home .raya {
+    width: 100%;
+    max-width: 620px; 
+    height: 8px;
+    background-color: #ffb74d;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.pagina-home .frase {
+    font-style: italic;
+    color: #5d4037;
+    font-size: 19px;
+    max-width: 500px;
+}
+
+.pagina-home .redes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.pagina-home .circulo {
+    background-color: #bc9a6c;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+
+@media (max-width: 850px) {
+    .pagina-home .navbar {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .pagina-home .menu {
+        gap: 20px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .pagina-home .contenedor {
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+        text-align: center;
+    }
+
+    .pagina-home .titulo-grande {
+        font-size: 40px;
+    }
+
+    .pagina-home .raya {
+        max-width: 80%;
+    }
+}
+
+
+
+
+body.dashboard {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.dashboard .header {
+    background: linear-gradient(135deg, #0d3b2e, #1f7a63, #6fcf97);
+    padding: 15px 30px;
+    color: #e8f5e9;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.dashboard .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard .logo-negocio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard .logo-negocio img {
+    width: 40px;
+}
+
+
+.dashboard .logo-negocio span {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: bold;
+    color: #e8f5e9;
+}
+
+.dashboard .user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard .user-avatar {
+    background: #6fcf97;
+    color: #0d3b2e;
+    padding: 10px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+
+.dashboard .main-container {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    flex: 1;
+}
+
+.dashboard .sidebar {
+    background: linear-gradient(180deg, #0d3b2e, #1f7a63);
+    padding: 20px;
+}
+
+.dashboard .nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #e8f5e9;
+    background: rgba(255,255,255,0.08);
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.dashboard .nav-link img {
+    width: 22px;
+}
+
+.dashboard .nav-link:hover {
+    background: rgba(111,207,151,0.3);
+    transform: translateX(5px);
+}
+
+.dashboard .nav-link.active {
+    background: #6fcf97;
+    color: #0d3b2e;
+}
+
+.dashboard .main-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dashboard .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+
+.dashboard .stats-card {
+    background: linear-gradient(135deg, #1f7a63, #0d3b2e);
+    color: #e8f5e9;
+    border-radius: 18px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    border: 1px solid rgba(111,207,151,0.25);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.dashboard .stats-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(111,207,151,0.25), transparent 60%);
+    transform: rotate(25deg);
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.dashboard .stats-card:hover::before {
+    opacity: 1;
+}
+
+
+.dashboard .stats-card:hover {
+    transform: translateY(-7px) scale(1.03);
+    background: linear-gradient(135deg, #6fcf97, #1f7a63, #0d3b2e);
+}
+
+
+.dashboard .stats-card img {
+    width: 42px;
+}
+
+/* texto */
+.dashboard .stats-card .info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.dashboard .stats-card .info span {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.dashboard .stats-card .info b {
+    font-size: 20px;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.dashboard .mini-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.dashboard .mini-card {
+    background: rgba(31,122,99,0.15);
+    border: 1px solid rgba(111,207,151,0.25);
+
+    padding: 12px;
+    border-radius: 12px;
+
+    text-align: center;
+    font-weight: 700;
+    color: #0d3b2e;
+
+    transition: 0.3s;
+}
+
+.dashboard .mini-card:hover {
+    background: rgba(111,207,151,0.25);
+    transform: translateY(-5px);
+}
+
+.dashboard .grid-secundario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.dashboard .card {
+    background: rgba(31,122,99,0.10);
+    border: 1px solid rgba(111,207,151,0.2);
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.dashboard .card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard .card > span {
+    font-weight: 900;
+    color: #0d3b2e;
+}
+
+
+.dashboard .item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-top: 10px;
+    background: rgba(111,207,151,0.18);
+    border-radius: 10px;
+    font-weight: 600;
+    color: #0d3b2e;
+}
+
+
+.dashboard .footer {
+    background: #0d3b2e;
+    color: #e8f5e9;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+
+@media (max-width: 900px) {
+
+    .dashboard .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard .sidebar {
+        display: flex;
+        overflow-x: auto;
+        gap: 10px;
+    }
+
+    .dashboard .nav {
+        flex-direction: row;
+    }
+
+    .dashboard .nav-link {
+        flex-direction: column;
+        min-width: 80px;
+        font-size: 12px;
+    }
+
+    .dashboard .grid-secundario {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .dashboard .header-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .dashboard .stats-card {
+        text-align: center;
+    }
+}
